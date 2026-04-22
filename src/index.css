@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-navy: #1a365d;
+  --color-navy-light: #2c5282;
+  --color-warm-grey: #4a5568;
+  --color-stone: #f7fafc;
+}
+
+@layer base {
+  body {
+    @apply bg-stone text-navy font-sans antialiased;
+  }
+}
+
+.legal-section-title {
+  @apply font-serif text-3xl md:text-4xl text-navy mb-6 tracking-tight;
+}
+
+.legal-card {
+  @apply bg-white border border-gray-100 p-8 hover:shadow-xl transition-all duration-300;
+}
